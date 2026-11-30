@@ -74,8 +74,8 @@ runner:
   image:
     registry: quay.io
     repository: codefresh/venona
-    tag: 2.0.17
-    digest: sha256:ed403015a0f049a00d60082ac99b82230ba67049127988fb5ce562161b7781b2
+    tag: 2.0.18
+    digest: sha256:4f729e3a37515af94e5a924e7837c4e86d3de47423725b6764f02d049606974e
   # -- Init container
   init:
     image:
