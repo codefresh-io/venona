@@ -75,7 +75,7 @@ runner:
     registry: quay.io
     repository: codefresh/venona
     tag: 2.0.17
-    digest: sha256:059bb4ed0de52550dc177ebcad67821276a7a5f97399d2de59ad951317d1ab59
+    digest: sha256:ed403015a0f049a00d60082ac99b82230ba67049127988fb5ce562161b7781b2
   # -- Init container
   init:
     image:
@@ -204,7 +204,7 @@ volumeProvisioner:
       registry: quay.io
       repository: codefresh/dind-volume-utils
       tag: 1.30.17
-      digest: sha256:4983f9377f4af25cd30213bcee81a0d468495fc6739abb33fbce2e5c9ca4b407
+      digest: sha256:5f7f0710f22d7a42cf7cc421f4a947e773fb89fe70bd8c218714a40bb1e0ad6c
     podAnnotations: {}
     podSecurityContext:
       enabled: false
@@ -404,7 +404,7 @@ runtime:
       repository: codefresh/dind
       tag: 3.1.0 # use `latest-rootless/rootless/3.0.20-rootless` tags for rootless-dind
       pullPolicy: IfNotPresent
-      digest: sha256:bd316260f334a412b5812aacf5116494acd2d2216aa0ec4ff374e3c1bda1d049
+      digest: sha256:c9e72476fc5b2f2494e303ef60ebdb0888d4c8e37e6dd6daa7b852d6bb0c6ad5
     # -- Set dind resources.
     resources:
       requests: null
@@ -552,12 +552,12 @@ runtime:
         registry: quay.io
         repository: codefresh/cf-docker-puller
         tag: 8.0.78
-        digest: sha256:4e7689c281853796ef4770abfa5d9ae592c20ca04b24c5761e739869d62c30b1
+        digest: sha256:9b5b0d1411c3318bba0a30b5214b0b90be6b78875ce12033fbb3703ce68fda0b
       docker-pusher:
         registry: quay.io
         repository: codefresh/cf-docker-pusher
         tag: 6.0.67
-        digest: sha256:ffb1c71ddfb5b935b5e636a66539615d44d2b8ed17de1b4fc34edcbbdbff21f1
+        digest: sha256:565692009537aa95da334f3e461e8528a53be58b7f3c23fcf8c15137bf93aea8
       fs-ops:
         registry: quay.io
         repository: codefresh/fs-ops
@@ -587,7 +587,7 @@ runtime:
         registry: quay.io
         repository: codefresh/cf-cosign-image-signer
         tag: 4.0.33
-        digest: sha256:c5daeafa7d6b6961b8680b0bd5055cdff786034809c23744d79df222b7901797
+        digest: sha256:70980a41b36fe1a6939d6ee837026a0969829253852863a8c6d604696a5f9024
       gc-builder:
         registry: quay.io
         repository: codefresh/gcloud-builder
