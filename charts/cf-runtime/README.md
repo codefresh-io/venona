@@ -1,6 +1,6 @@
 ## Codefresh Runner
 
-![Version: 11.0.9](https://img.shields.io/badge/Version-11.0.9-informational?style=flat-square)
+![Version: 11.0.10](https://img.shields.io/badge/Version-11.0.10-informational?style=flat-square)
 
 Helm chart for deploying [Codefresh Runner](https://codefresh.io/docs/docs/installation/codefresh-runner/) to Kubernetes.
 
@@ -1523,7 +1523,7 @@ Install the Helm chart
 | runner.enabled | bool | `true` | Enable the runner |
 | runner.env | object | `{"NEW_RELIC_ENABLED":"false"}` | Add additional env vars |
 | runner.env.NEW_RELIC_ENABLED | string | `"false"` | DEPRECATED: New Relic instrumentation is no longer supported and will be removed in future version. Use OTel instead. |
-| runner.image | object | `{"digest":"sha256:059bb4ed0de52550dc177ebcad67821276a7a5f97399d2de59ad951317d1ab59","registry":"quay.io","repository":"codefresh/venona","tag":"2.0.17"}` | Set image |
+| runner.image | object | `{"digest":"sha256:4f729e3a37515af94e5a924e7837c4e86d3de47423725b6764f02d049606974e","registry":"quay.io","repository":"codefresh/venona","tag":"2.0.18"}` | Set image |
 | runner.init | object | `{"image":{"digest":"sha256:23835a9e61d643334184a2e696c5eda83431f73589f86798960a3131a08434d8","registry":"quay.io","repository":"codefresh/cli","tag":"2.0.0-rootless"},"resources":{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"0.2","memory":"256Mi"}}}` | Init container |
 | runner.name | string | `""` | Set runner deployment name |
 | runner.nodeSelector | object | `{}` | Set node selector |
