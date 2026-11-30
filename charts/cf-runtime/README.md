@@ -1,6 +1,6 @@
 ## Codefresh Runner
 
-![Version: 11.0.11](https://img.shields.io/badge/Version-11.0.11-informational?style=flat-square)
+![Version: 11.1.0](https://img.shields.io/badge/Version-11.1.0-informational?style=flat-square)
 
 Helm chart for deploying [Codefresh Runner](https://codefresh.io/docs/docs/installation/codefresh-runner/) to Kubernetes.
 
@@ -24,6 +24,7 @@ Helm chart for deploying [Codefresh Runner](https://codefresh.io/docs/docs/insta
   - [To 9.x](#to-9-x)
   - [To 10.1.x](#to-10-1-x)
   - [To 11.x](#to-11-x)
+  - [To 11.1.x](#to-11-1-x)
 - [Architecture](#architecture)
 - [Configuration](#configuration)
   - [Runtime spec synchronization](#runtime-spec-synchronization)
@@ -385,6 +386,11 @@ runtime:
 * **Removed**: `deploy` step ([docs](https://codefresh.io/docs/docs/pipelines/steps/deploy/)) drops support for 1.33-1.34 Kubernetes version. Supported versions are: 1.37, 1.36, 1.35.
 
 * **Removed**: Legacy key-value format of `runtime.engine.runtimeImages` (e.g. `COMPOSE_IMAGE: quay.io/codefresh/compose:<tag>`) is no longer supported. Use the map format with `registry`, `repository`, `tag` and `digest` fields instead. See [To 7.9.x](#to-7-9-x) for migration details.
+
+### To 11.1.x
+
+* **Changed**: Docker upgraded to version 29.10.x with potentially breaking changes. After upgrading, pulls and pushes to local registries that use HTTP or untrusted TLS certificates may fail unless those registries are explicitly included in your insecure registry configuration.
+  Please refer to the [Docker release notes](https://docs.docker.com/engine/release-notes/29/#29100) for more details.
 
 ## Architecture
 
