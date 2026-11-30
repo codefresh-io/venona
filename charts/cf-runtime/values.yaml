@@ -402,7 +402,7 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/dind
-      tag: 3.1.0 # use `latest-rootless/rootless/3.0.20-rootless` tags for rootless-dind
+      tag: 3.1.0 # use `latest-rootless/rootless/<version>-rootless` tags for rootless-dind
       pullPolicy: IfNotPresent
       digest: sha256:c9e72476fc5b2f2494e303ef60ebdb0888d4c8e37e6dd6daa7b852d6bb0c6ad5
     # -- Set dind resources.
