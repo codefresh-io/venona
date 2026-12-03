@@ -541,8 +541,8 @@ runtime:
       container-logger:
         registry: quay.io
         repository: codefresh/cf-container-logger
-        tag: 2.0.52
-        digest: sha256:06a668471debefdef0efbff0a49fedfbb94e5d2953ca34590f5fc726d1732239
+        tag: 2.0.53
+        digest: sha256:de0f8f14863a48b6d617bee950992f23d1366f9c8ce1600e8df20fd7b2abb7a3
       docker-builder:
         registry: quay.io
         repository: codefresh/cf-docker-builder
