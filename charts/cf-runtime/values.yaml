@@ -402,7 +402,7 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/dind
-      tag: 3.1.0 # use `latest-rootless/rootless/<version>-rootless` tags for rootless-dind
+      tag: 3.1.1 # use `latest-rootless/rootless/<version>-rootless` tags for rootless-dind
       pullPolicy: IfNotPresent
       digest: sha256:c9e72476fc5b2f2494e303ef60ebdb0888d4c8e37e6dd6daa7b852d6bb0c6ad5
     # -- Set dind resources.
@@ -511,7 +511,7 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/engine
-      tag: 3.4.6
+      tag: 3.4.8
       pullPolicy: IfNotPresent
       digest: sha256:7fab27930bdb515a1b2d844be54fc5cfebc4a0383f72c928f3d61909118a397b
     # -- Set container command.
@@ -536,7 +536,7 @@ runtime:
       compose:
         registry: quay.io
         repository: codefresh/compose
-        tag: 1.8.2
+        tag: 1.8.3
         digest: sha256:b4e59ae3d2d8f46279578a5188d70c9f46b7c6a33c3dcb792799a822b40db7cb
       container-logger:
         registry: quay.io
@@ -546,12 +546,12 @@ runtime:
       docker-builder:
         registry: quay.io
         repository: codefresh/cf-docker-builder
-        tag: 1.7.23
+        tag: 1.7.24
         digest: sha256:0ffb6d87b7e08945cb2e4f625cf0db52bd9e2fc0c85bc70811ea97ffbd7f0cd2
       docker-puller:
         registry: quay.io
         repository: codefresh/cf-docker-puller
-        tag: 8.0.78
+        tag: 8.0.80
         digest: sha256:9b5b0d1411c3318bba0a30b5214b0b90be6b78875ce12033fbb3703ce68fda0b
       docker-pusher:
         registry: quay.io
@@ -571,7 +571,7 @@ runtime:
       kube-deploy:
         registry: quay.io
         repository: codefresh/cf-deploy-kubernetes
-        tag: 19.0.5
+        tag: 19.0.6
         digest: sha256:7555253e0a234f0acac6e82d9641cb98dfb0ac9ec1186b4ef4cce6637d8e7339
       pipeline-debugger:
         registry: quay.io
@@ -581,7 +581,7 @@ runtime:
       template-engine:
         registry: quay.io
         repository: codefresh/pikolo
-        tag: 0.15.32
+        tag: 0.15.33
         digest: sha256:fdf75db34e84bf8c5acb4af43a2ab10fa25f0e579da895191b42de49a586d9c8
       cosign-image-signer:
         registry: quay.io
