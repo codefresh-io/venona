@@ -1,0 +1,17 @@
+charts/cf-runtime/values.yaml
+  h_48b74706cf95a4 544
+  h_48b74706cf95a4 545
+charts/cf-runtime/README.md
+  h_48b74706cf95a4 1587
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1e47c589f217cf3b46fb80026e99043622ac7cfa",
+  "prompts": {},
+  "humans": {
+    "h_48b74706cf95a4": {
+      "author": "Bohdan Pysarenko <bohdan.pisarenko@octopus.com>"
+    }
+  }
+}
