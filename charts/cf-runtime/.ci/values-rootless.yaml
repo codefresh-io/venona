@@ -16,7 +16,7 @@ runtime:
   dind:
     image:
       tag: 3.1.1-rootless
-      digest: sha256:73624a14afbfd519d6524e465f04d0e0e68cb2a61e0550a95b709ce2478ac8de
+      digest: sha256:d266e4cdedc62b371f34ae8686a941a1f5f7be0daeac82ea5173b3d89c590f3b
     userVolumeMounts:
       dind:
         name: dind
