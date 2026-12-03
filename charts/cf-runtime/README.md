@@ -1391,7 +1391,7 @@ Install the Helm chart
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://quay.io/codefresh/charts | cf-common | 0.21.0 |
+| oci://quay.io/codefresh/charts | cf-common | 0.35.0 |
 
 ## Values
 
