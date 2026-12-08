@@ -81,7 +81,7 @@ runner:
     image:
       registry: quay.io
       repository: codefresh/cli
-      tag: 2.0.0-rootless
+      tag: 2.1.1-rootless
       digest: sha256:23835a9e61d643334184a2e696c5eda83431f73589f86798960a3131a08434d8
     resources:
       limits:
@@ -746,7 +746,7 @@ runtime:
       image:
         registry: quay.io
         repository: codefresh/cli
-        tag: 2.0.0-rootless
+        tag: 2.1.1-rootless
         digest: sha256:23835a9e61d643334184a2e696c5eda83431f73589f86798960a3131a08434d8
       rbac:
         enabled: true
@@ -768,7 +768,7 @@ runtime:
       image:
         registry: quay.io
         repository: codefresh/cli
-        tag: 2.0.0-rootless
+        tag: 2.1.1-rootless
         digest: sha256:23835a9e61d643334184a2e696c5eda83431f73589f86798960a3131a08434d8
       affinity: {}
       nodeSelector: {}
@@ -985,7 +985,7 @@ monitor:
   image:
     registry: quay.io
     repository: codefresh/cf-k8s-agent
-    tag: 1.3.69
+    tag: 1.3.70
     digest: sha256:802dc6386513c1084b092cc5b6e7ac6794a7244048f7acf6d5557a16c8f8b205
   # -- Add additional env vars
   env: {}
