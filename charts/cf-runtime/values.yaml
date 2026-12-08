@@ -82,7 +82,7 @@ runner:
       registry: quay.io
       repository: codefresh/cli
       tag: 2.1.1-rootless
-      digest: sha256:23835a9e61d643334184a2e696c5eda83431f73589f86798960a3131a08434d8
+      digest: sha256:3db8eb8ddbd74d45282bcd696bcda0618df7d40028dafecd8d87e4d4cf31ed61
     resources:
       limits:
         memory: 512Mi
@@ -602,7 +602,7 @@ runtime:
         registry: docker.io
         repository: alpine
         tag: latest
-        digest: sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+        digest: sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
     # -- Set additional env vars.
     env:
       # -- Telemetry configuration
@@ -747,7 +747,7 @@ runtime:
         registry: quay.io
         repository: codefresh/cli
         tag: 2.1.1-rootless
-        digest: sha256:23835a9e61d643334184a2e696c5eda83431f73589f86798960a3131a08434d8
+        digest: sha256:3db8eb8ddbd74d45282bcd696bcda0618df7d40028dafecd8d87e4d4cf31ed61
       rbac:
         enabled: true
       annotations: {}
@@ -769,7 +769,7 @@ runtime:
         registry: quay.io
         repository: codefresh/cli
         tag: 2.1.1-rootless
-        digest: sha256:23835a9e61d643334184a2e696c5eda83431f73589f86798960a3131a08434d8
+        digest: sha256:3db8eb8ddbd74d45282bcd696bcda0618df7d40028dafecd8d87e4d4cf31ed61
       affinity: {}
       nodeSelector: {}
       podSecurityContext: {}
@@ -986,7 +986,7 @@ monitor:
     registry: quay.io
     repository: codefresh/cf-k8s-agent
     tag: 1.3.70
-    digest: sha256:802dc6386513c1084b092cc5b6e7ac6794a7244048f7acf6d5557a16c8f8b205
+    digest: sha256:db603f120d90e505c3ca0ef309c95fe68475a4a178e99f2b6774789020f3fbaa
   # -- Add additional env vars
   env: {}
   # -- Service Account parameters
