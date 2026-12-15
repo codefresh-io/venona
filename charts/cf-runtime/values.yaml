@@ -203,7 +203,7 @@ volumeProvisioner:
     image:
       registry: quay.io
       repository: codefresh/dind-volume-utils
-      tag: 1.30.17
+      tag: 1.30.18
       digest: sha256:5f7f0710f22d7a42cf7cc421f4a947e773fb89fe70bd8c218714a40bb1e0ad6c
     podAnnotations: {}
     podSecurityContext:
@@ -511,7 +511,7 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/engine
-      tag: 3.4.8
+      tag: 3.4.11
       pullPolicy: IfNotPresent
       digest: sha256:bff3d3288b7ae90d7e138fc72100353ca890a06baa5d4b43811f96dd2f910663
     # -- Set container command.
@@ -541,7 +541,7 @@ runtime:
       container-logger:
         registry: quay.io
         repository: codefresh/cf-container-logger
-        tag: 2.0.53
+        tag: 2.0.55
         digest: sha256:de0f8f14863a48b6d617bee950992f23d1366f9c8ce1600e8df20fd7b2abb7a3
       docker-builder:
         registry: quay.io
@@ -551,7 +551,7 @@ runtime:
       docker-puller:
         registry: quay.io
         repository: codefresh/cf-docker-puller
-        tag: 8.0.80
+        tag: 8.0.81
         digest: sha256:049ac17a51ac6deb14dbe0a690729eacd91262002ba6d144555613d75247c2af
       docker-pusher:
         registry: quay.io
@@ -561,12 +561,12 @@ runtime:
       fs-ops:
         registry: quay.io
         repository: codefresh/fs-ops
-        tag: 1.2.17
+        tag: 1.2.18
         digest: sha256:6643511c55120faf6d2db4ac1d7639fe5a54639295cfe6832dd89ed3fa27b464
       git-cloner:
         registry: quay.io
         repository: codefresh/cf-git-cloner
-        tag: 10.3.18
+        tag: 10.4.0
         digest: sha256:76f1ca654b8035479c67d981b8da5d97cf10c8549b92ecb443bb546cd03c7c2b
       kube-deploy:
         registry: quay.io
@@ -581,17 +581,17 @@ runtime:
       template-engine:
         registry: quay.io
         repository: codefresh/pikolo
-        tag: 0.15.33
+        tag: 0.15.34
         digest: sha256:30b241cbb52d52f90e053031b3ff6aeefbf10cb8149d1b51b0c35aec9953a413
       cosign-image-signer:
         registry: quay.io
         repository: codefresh/cf-cosign-image-signer
-        tag: 4.0.33
+        tag: 4.0.34
         digest: sha256:70980a41b36fe1a6939d6ee837026a0969829253852863a8c6d604696a5f9024
       gc-builder:
         registry: quay.io
         repository: codefresh/gcloud-builder
-        tag: 0.5.41
+        tag: 0.5.42
         digest: sha256:abc7642256b13ab5eb0a997238852d383826c58037d2df3683568cdab6500f01
       default-qemu:
         registry: docker.io
