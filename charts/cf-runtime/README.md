@@ -1529,7 +1529,7 @@ Install the Helm chart
 | runner.enabled | bool | `true` | Enable the runner |
 | runner.env | object | `{"NEW_RELIC_ENABLED":"false"}` | Add additional env vars |
 | runner.env.NEW_RELIC_ENABLED | string | `"false"` | DEPRECATED: New Relic instrumentation is no longer supported and will be removed in future version. Use OTel instead. |
-| runner.image | object | `{"digest":"sha256:4f729e3a37515af94e5a924e7837c4e86d3de47423725b6764f02d049606974e","registry":"quay.io","repository":"codefresh/venona","tag":"2.0.18"}` | Set image |
+| runner.image | object | `{"digest":"sha256:d78b5b4e5a7a2222970156190c263aac0471447acd987d6f887e82a39515b271","registry":"quay.io","repository":"codefresh/venona","tag":"2.0.19"}` | Set image |
 | runner.init | object | `{"image":{"digest":"sha256:3db8eb8ddbd74d45282bcd696bcda0618df7d40028dafecd8d87e4d4cf31ed61","registry":"quay.io","repository":"codefresh/cli","tag":"2.1.1-rootless"},"resources":{"limits":{"cpu":"1","memory":"512Mi"},"requests":{"cpu":"0.2","memory":"256Mi"}}}` | Init container |
 | runner.name | string | `""` | Set runner deployment name |
 | runner.nodeSelector | object | `{}` | Set node selector |
