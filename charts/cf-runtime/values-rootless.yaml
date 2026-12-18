@@ -18,7 +18,7 @@ volumeProvisioner:
 runtime:
   dind:
     image:
-      tag: 3.1.1-rootless
+      tag: 3.1.2-rootless
       digest: sha256:d266e4cdedc62b371f34ae8686a941a1f5f7be0daeac82ea5173b3d89c590f3b
     userVolumeMounts:
       dind:

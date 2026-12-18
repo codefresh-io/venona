@@ -81,7 +81,7 @@ runner:
     image:
       registry: quay.io
       repository: codefresh/cli
-      tag: 2.1.1-rootless
+      tag: 3.0.0-rootless
       digest: sha256:3db8eb8ddbd74d45282bcd696bcda0618df7d40028dafecd8d87e4d4cf31ed61
     resources:
       limits:
@@ -153,7 +153,7 @@ volumeProvisioner:
   image:
     registry: quay.io
     repository: codefresh/dind-volume-provisioner
-    tag: 2.1.6
+    tag: 2.1.9
     digest: sha256:c309d3837946914e0f2ba7fd872bfacd182355628dd615285e6eeb2b11e7bdad
   # -- Add additional env vars
   env: {}
@@ -203,7 +203,7 @@ volumeProvisioner:
     image:
       registry: quay.io
       repository: codefresh/dind-volume-utils
-      tag: 1.30.18
+      tag: 1.30.19
       digest: sha256:ccfedfa55e581dbc60049db19712d8cb99af4a5f06d996656c5f3f0743ecd416
     podAnnotations: {}
     podSecurityContext:
@@ -237,7 +237,7 @@ volumeProvisioner:
     image:
       registry: quay.io
       repository: codefresh/dind-volume-cleanup
-      tag: 1.2.1
+      tag: 1.2.2
       digest: sha256:3713f7aca59cbe556cd64fa552269b273ff8761d10108a3bf13d3b56083f965f
     env: {}
     concurrencyPolicy: Forbid
@@ -402,7 +402,7 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/dind
-      tag: 3.1.1 # use `latest-rootless/rootless/<version>-rootless` tags for rootless-dind
+      tag: 3.1.2 # use `latest-rootless/rootless/<version>-rootless` tags for rootless-dind
       pullPolicy: IfNotPresent
       digest: sha256:f29ce5885ffca6599b93ca3755ef6f2f34b5b544ca651415a7f34a9c0d00830a
     # -- Set dind resources.
@@ -511,7 +511,7 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/engine
-      tag: 3.4.11
+      tag: 4.0.0
       pullPolicy: IfNotPresent
       digest: sha256:3968bf0d6a9acc02be5be78b7fabc5631a947b17ca6fb0f193cb7a1818b22c9d
     # -- Set container command.
@@ -536,27 +536,27 @@ runtime:
       compose:
         registry: quay.io
         repository: codefresh/compose
-        tag: 1.8.3
+        tag: 1.8.5
         digest: sha256:44f6f5b56cf55673eb5aeda25aa08ed2fd4322cc95dd7714e8f23564e336ddce
       container-logger:
         registry: quay.io
         repository: codefresh/cf-container-logger
-        tag: 2.0.55
+        tag: 3.0.3
         digest: sha256:ab48e46f851dc0159d95bd5f52c941c6725c0f9deb3a8f1fe852903696d78279
       docker-builder:
         registry: quay.io
         repository: codefresh/cf-docker-builder
-        tag: 1.7.24
+        tag: 1.7.28
         digest: sha256:737070a65f03ea41377e2c50b140632eed1905ebf58a2549ac4c387913a2aa51
       docker-puller:
         registry: quay.io
         repository: codefresh/cf-docker-puller
-        tag: 8.0.81
+        tag: 8.0.86
         digest: sha256:11f2aa6095a464c88c47366aa2e327aa4d25e8e111cccd9e22c54404423df495
       docker-pusher:
         registry: quay.io
         repository: codefresh/cf-docker-pusher
-        tag: 6.0.67
+        tag: 6.0.70
         digest: sha256:565692009537aa95da334f3e461e8528a53be58b7f3c23fcf8c15137bf93aea8
       fs-ops:
         registry: quay.io
@@ -571,27 +571,27 @@ runtime:
       kube-deploy:
         registry: quay.io
         repository: codefresh/cf-deploy-kubernetes
-        tag: 19.0.6
+        tag: 19.0.7
         digest: sha256:b747530aa9d7b000df69e8946de799b1104d11800bbad0525bfe2c6894f70f4a
       pipeline-debugger:
         registry: quay.io
         repository: codefresh/cf-debugger
-        tag: 1.3.20
+        tag: 1.3.22
         digest: sha256:bfe13074ccfd2053c32d2b9102054d547e4b753bc0a7870e784d518f6c7b5473
       template-engine:
         registry: quay.io
         repository: codefresh/pikolo
-        tag: 0.15.34
+        tag: 0.15.36
         digest: sha256:f5363b87dc4aaed8bcded0bd302312f02b936e822b4e70275d4e938d7f5f3e9b
       cosign-image-signer:
         registry: quay.io
         repository: codefresh/cf-cosign-image-signer
-        tag: 4.0.34
+        tag: 4.0.38
         digest: sha256:78f4b47a6a69b3b8d55b2ef44909f43fa234f19d5ed559ff882dccc4251fa8b3
       gc-builder:
         registry: quay.io
         repository: codefresh/gcloud-builder
-        tag: 0.5.42
+        tag: 0.5.45
         digest: sha256:df2212b682c9aaf5082b4c8ef2fb8a934a076552b8e9779c03b736365b612bb4
       default-qemu:
         registry: docker.io
@@ -746,7 +746,7 @@ runtime:
       image:
         registry: quay.io
         repository: codefresh/cli
-        tag: 2.1.1-rootless
+        tag: 3.0.0-rootless
         digest: sha256:3db8eb8ddbd74d45282bcd696bcda0618df7d40028dafecd8d87e4d4cf31ed61
       rbac:
         enabled: true
@@ -768,7 +768,7 @@ runtime:
       image:
         registry: quay.io
         repository: codefresh/cli
-        tag: 2.1.1-rootless
+        tag: 3.0.0-rootless
         digest: sha256:3db8eb8ddbd74d45282bcd696bcda0618df7d40028dafecd8d87e4d4cf31ed61
       affinity: {}
       nodeSelector: {}
@@ -826,7 +826,7 @@ appProxy:
   image:
     registry: quay.io
     repository: codefresh/cf-app-proxy
-    tag: 0.1.19
+    tag: 0.2.0
     digest: sha256:6f5aa9824cc17f11c6e0597fec14130fd2712284a75cd9afd39bc4f7aceb2710
   # -- Add additional env vars
   env:
@@ -985,7 +985,7 @@ monitor:
   image:
     registry: quay.io
     repository: codefresh/cf-k8s-agent
-    tag: 1.3.70
+    tag: 1.3.73
     digest: sha256:db603f120d90e505c3ca0ef309c95fe68475a4a178e99f2b6774789020f3fbaa
   # -- Add additional env vars
   env: {}
