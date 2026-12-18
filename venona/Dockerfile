@@ -1,4 +1,4 @@
-FROM octopusdeploy/dhi-golang:1.27.4-alpine3.24-dev@sha256:4704447ec7de0d76a2fab4bc8075a08cd93032a1ce20316399bbca74f1b1bce3 AS build
+FROM octopusdeploy/dhi-golang:1.27.5-alpine3.24-dev@sha256:b900b1a312678e98d49f845701cd1b3e4518557dbe581b0c482a19c9c5b4b534 AS build
 RUN apk -U add --no-cache git make ca-certificates && update-ca-certificates
 WORKDIR /venona
 COPY . .
