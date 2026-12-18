@@ -74,8 +74,8 @@ runner:
   image:
     registry: quay.io
     repository: codefresh/venona
-    tag: 2.0.18
-    digest: sha256:4f729e3a37515af94e5a924e7837c4e86d3de47423725b6764f02d049606974e
+    tag: 2.0.19
+    digest: sha256:d78b5b4e5a7a2222970156190c263aac0471447acd987d6f887e82a39515b271
   # -- Init container
   init:
     image:
@@ -203,8 +203,8 @@ volumeProvisioner:
     image:
       registry: quay.io
       repository: codefresh/dind-volume-utils
-      tag: 1.30.17
-      digest: sha256:5f7f0710f22d7a42cf7cc421f4a947e773fb89fe70bd8c218714a40bb1e0ad6c
+      tag: 1.30.18
+      digest: sha256:ccfedfa55e581dbc60049db19712d8cb99af4a5f06d996656c5f3f0743ecd416
     podAnnotations: {}
     podSecurityContext:
       enabled: false
@@ -511,9 +511,9 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/engine
-      tag: 3.4.8
+      tag: 3.4.11
       pullPolicy: IfNotPresent
-      digest: sha256:bff3d3288b7ae90d7e138fc72100353ca890a06baa5d4b43811f96dd2f910663
+      digest: sha256:3968bf0d6a9acc02be5be78b7fabc5631a947b17ca6fb0f193cb7a1818b22c9d
     # -- Set container command.
     command:
       - 'node'
@@ -541,8 +541,8 @@ runtime:
       container-logger:
         registry: quay.io
         repository: codefresh/cf-container-logger
-        tag: 2.0.53
-        digest: sha256:de0f8f14863a48b6d617bee950992f23d1366f9c8ce1600e8df20fd7b2abb7a3
+        tag: 2.0.55
+        digest: sha256:ab48e46f851dc0159d95bd5f52c941c6725c0f9deb3a8f1fe852903696d78279
       docker-builder:
         registry: quay.io
         repository: codefresh/cf-docker-builder
@@ -551,8 +551,8 @@ runtime:
       docker-puller:
         registry: quay.io
         repository: codefresh/cf-docker-puller
-        tag: 8.0.80
-        digest: sha256:049ac17a51ac6deb14dbe0a690729eacd91262002ba6d144555613d75247c2af
+        tag: 8.0.81
+        digest: sha256:11f2aa6095a464c88c47366aa2e327aa4d25e8e111cccd9e22c54404423df495
       docker-pusher:
         registry: quay.io
         repository: codefresh/cf-docker-pusher
@@ -561,13 +561,13 @@ runtime:
       fs-ops:
         registry: quay.io
         repository: codefresh/fs-ops
-        tag: 1.2.17
-        digest: sha256:6643511c55120faf6d2db4ac1d7639fe5a54639295cfe6832dd89ed3fa27b464
+        tag: 1.2.18
+        digest: sha256:63498e87c9ab553f52d4507fd5b6d9d4878c23143d022d77f101ff857064f0c9
       git-cloner:
         registry: quay.io
         repository: codefresh/cf-git-cloner
-        tag: 10.3.18
-        digest: sha256:76f1ca654b8035479c67d981b8da5d97cf10c8549b92ecb443bb546cd03c7c2b
+        tag: 10.4.0
+        digest: sha256:a91a9fe9ec0cc2830acb9e342e60a93e1dafac818451ff2685570a86a462795a
       kube-deploy:
         registry: quay.io
         repository: codefresh/cf-deploy-kubernetes
@@ -581,18 +581,18 @@ runtime:
       template-engine:
         registry: quay.io
         repository: codefresh/pikolo
-        tag: 0.15.33
-        digest: sha256:30b241cbb52d52f90e053031b3ff6aeefbf10cb8149d1b51b0c35aec9953a413
+        tag: 0.15.34
+        digest: sha256:f5363b87dc4aaed8bcded0bd302312f02b936e822b4e70275d4e938d7f5f3e9b
       cosign-image-signer:
         registry: quay.io
         repository: codefresh/cf-cosign-image-signer
-        tag: 4.0.33
-        digest: sha256:70980a41b36fe1a6939d6ee837026a0969829253852863a8c6d604696a5f9024
+        tag: 4.0.34
+        digest: sha256:78f4b47a6a69b3b8d55b2ef44909f43fa234f19d5ed559ff882dccc4251fa8b3
       gc-builder:
         registry: quay.io
         repository: codefresh/gcloud-builder
-        tag: 0.5.41
-        digest: sha256:abc7642256b13ab5eb0a997238852d383826c58037d2df3683568cdab6500f01
+        tag: 0.5.42
+        digest: sha256:df2212b682c9aaf5082b4c8ef2fb8a934a076552b8e9779c03b736365b612bb4
       default-qemu:
         registry: docker.io
         repository: tonistiigi/binfmt
@@ -602,7 +602,7 @@ runtime:
         registry: docker.io
         repository: alpine
         tag: latest
-        digest: sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+        digest: sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
     # -- Set additional env vars.
     env:
       # -- Telemetry configuration
