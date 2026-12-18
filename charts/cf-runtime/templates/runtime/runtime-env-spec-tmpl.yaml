@@ -142,6 +142,9 @@ dockerDaemonScheduler:
     {{- with $dindContext.nodeSelector }}
     nodeSelector: {{- toYaml . | nindent 6 }}
     {{- end }}
+    {{- with $dindContext.runtimeClassName }}
+    runtimeClassName: {{ . }}
+    {{- end }}
   {{- with $dindContext.affinity }}
   affinity:  {{- toYaml . | nindent 4 }}
   {{- end }}

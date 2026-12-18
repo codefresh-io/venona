@@ -26,6 +26,7 @@ runtime:
       key: dind
     nodeSelector:
       topology.kubernetes.io/zone: us-east-1a
+    runtimeClassName: gvisor
     affinity:
       nodeAffinity:
         requiredDuringSchedulingIgnoredDuringExecution:

@@ -471,6 +471,8 @@ runtime:
     containerSecurityContext: {}
     # -- Set scheduler name.
     schedulerName: ""
+    # -- Set runtime class name.
+    runtimeClassName: ""
     # -- Set service account for pod.
     serviceAccount: codefresh-engine
     # -- Keep `true` as default!
