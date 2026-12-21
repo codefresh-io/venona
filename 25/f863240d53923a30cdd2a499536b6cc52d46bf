@@ -1,0 +1,21 @@
+charts/cf-runtime/README.md
+  s_18073850dcb0ba::t_77ff19eb47f366 1587
+charts/cf-runtime/values.yaml
+  s_18073850dcb0ba::t_6b5eab5a8fbbe8 605
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "25f863240d53923a30cdd2a499536b6cc52d46bf",
+  "prompts": {},
+  "sessions": {
+    "s_18073850dcb0ba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c6bfffca-1440-4bc1-9b21-6f7ce3e2ac11",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andrii-codefresh <andrii@codefresh.io>"
+    }
+  }
+}

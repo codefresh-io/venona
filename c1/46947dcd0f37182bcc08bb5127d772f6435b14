@@ -1,0 +1,21 @@
+charts/cf-runtime/values.yaml
+  h_e5037b46dfdc11 77-78
+charts/cf-runtime/README.md
+  h_e5037b46dfdc11 1526
+  h_e5037b46dfdc11 3
+charts/cf-runtime/Chart.yaml
+  h_e5037b46dfdc11 4,21,24
+venona/VERSION
+  h_e5037b46dfdc11 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c146947dcd0f37182bcc08bb5127d772f6435b14",
+  "prompts": {},
+  "humans": {
+    "h_e5037b46dfdc11": {
+      "author": "Zhenya Tikhonov <zhenya.tikhonov@octopus.com>"
+    }
+  }
+}

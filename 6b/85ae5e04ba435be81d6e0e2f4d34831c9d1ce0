@@ -1,0 +1,14 @@
+charts/cf-runtime/README.md
+  h_48b74706cf95a4 1394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6b85ae5e04ba435be81d6e0e2f4d34831c9d1ce0",
+  "prompts": {},
+  "humans": {
+    "h_48b74706cf95a4": {
+      "author": "Bohdan Pysarenko <bohdan.pisarenko@octopus.com>"
+    }
+  }
+}

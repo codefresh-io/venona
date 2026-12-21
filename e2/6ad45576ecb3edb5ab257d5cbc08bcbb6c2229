@@ -1,0 +1,19 @@
+charts/cf-runtime/Chart.yaml
+  h_e5037b46dfdc11 4,21,24
+charts/cf-runtime/README.md.gotmpl
+  h_e5037b46dfdc11 27,390-394
+  h_e5037b46dfdc11 395
+charts/cf-runtime/README.md
+  h_e5037b46dfdc11 3,27,390-394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e26ad45576ecb3edb5ab257d5cbc08bcbb6c2229",
+  "prompts": {},
+  "humans": {
+    "h_e5037b46dfdc11": {
+      "author": "Zhenya Tikhonov <zhenya.tikhonov@octopus.com>"
+    }
+  }
+}
