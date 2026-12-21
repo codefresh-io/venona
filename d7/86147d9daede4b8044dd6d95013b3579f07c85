@@ -1,0 +1,14 @@
+charts/cf-runtime/values.yaml
+  h_9fd7d1a18c4091 226-227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d786147d9daede4b8044dd6d95013b3579f07c85",
+  "prompts": {},
+  "humans": {
+    "h_9fd7d1a18c4091": {
+      "author": "Alina <alina.shportiuk@codefresh.io>"
+    }
+  }
+}
