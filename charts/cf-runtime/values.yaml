@@ -557,7 +557,7 @@ runtime:
         registry: quay.io
         repository: codefresh/cf-docker-pusher
         tag: 6.0.72
-        digest: sha256:f3de4a0852db4d54dd8398502bdf8f47cd4cb4f449c727a3421e388e84ee4c38
+        digest: sha256:0150d687fb68410b8887bd5a1426502ce4bfaa75052cadb92ed0c70f9a156b6b
       fs-ops:
         registry: quay.io
         repository: codefresh/fs-ops
@@ -592,7 +592,7 @@ runtime:
         registry: quay.io
         repository: codefresh/gcloud-builder
         tag: 0.5.46
-        digest: sha256:25e0fe5bd97687da08089d5df0020621fdb6b37ab24f697ef6641ca9076c3d9b
+        digest: sha256:2d5ac91d0047293ffa714b55317e758d77290718d30bdd9324c85ab283e041d2
       default-qemu:
         registry: docker.io
         repository: tonistiigi/binfmt
@@ -827,7 +827,7 @@ appProxy:
     registry: quay.io
     repository: codefresh/cf-app-proxy
     tag: 0.2.1
-    digest: sha256:7b77265555150f4b2047a018f83f2fb6efb61fb710c4d6e58d164555a50d50b1
+    digest: sha256:00fa01029a0efad576c7677214d767b4c123d609b532b12173641ee76334586a
   # -- Add additional env vars
   env:
     # -- Telemetry configuration
