@@ -74,8 +74,8 @@ runner:
   image:
     registry: quay.io
     repository: codefresh/venona
-    tag: 2.0.19
-    digest: sha256:d78b5b4e5a7a2222970156190c263aac0471447acd987d6f887e82a39515b271
+    tag: 2.0.20
+    digest: sha256:be75facfe03659872704b880e07b38280359e83b38ecfe5978fbf294b11f05cb
   # -- Init container
   init:
     image:
@@ -601,7 +601,7 @@ runtime:
       alpine:
         registry: docker.io
         repository: alpine
-        tag: latest
+        tag: 3.25
         digest: sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
     # -- Set additional env vars.
     env:
@@ -783,8 +783,8 @@ runtime:
     image:
       registry: quay.io
       repository: codefresh/kubectl
-      tag: 1.37.2-cf-2
-      digest: sha256:b43b7b50c8984cf54349f29151124db550cb78a120800d76c9798d1f3a3de734
+      tag: 1.38.0-cf-1
+      digest: sha256:63874b5264a2087b92c0f1d591c568e1a6fbfc45e1bb2eb3d7a9b30cd3aaf1d3
     rbac:
       enabled: true
     annotations: {}
