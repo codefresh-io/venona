@@ -1,0 +1,14 @@
+charts/cf-runtime/README.md
+  h_9fd7d1a18c4091 1554
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7daea17a96b749a6d089413163a11901527cf3c1",
+  "prompts": {},
+  "humans": {
+    "h_9fd7d1a18c4091": {
+      "author": "Alina <alina.shportiuk@codefresh.io>"
+    }
+  }
+}
