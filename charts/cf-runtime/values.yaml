@@ -556,7 +556,7 @@ runtime:
       docker-pusher:
         registry: quay.io
         repository: codefresh/cf-docker-pusher
-        tag: 6.0.70
+        tag: 6.0.72
         digest: sha256:f3de4a0852db4d54dd8398502bdf8f47cd4cb4f449c727a3421e388e84ee4c38
       fs-ops:
         registry: quay.io
@@ -591,7 +591,7 @@ runtime:
       gc-builder:
         registry: quay.io
         repository: codefresh/gcloud-builder
-        tag: 0.5.45
+        tag: 0.5.46
         digest: sha256:25e0fe5bd97687da08089d5df0020621fdb6b37ab24f697ef6641ca9076c3d9b
       default-qemu:
         registry: docker.io
@@ -826,7 +826,7 @@ appProxy:
   image:
     registry: quay.io
     repository: codefresh/cf-app-proxy
-    tag: 0.2.0
+    tag: 0.2.1
     digest: sha256:7b77265555150f4b2047a018f83f2fb6efb61fb710c4d6e58d164555a50d50b1
   # -- Add additional env vars
   env:
